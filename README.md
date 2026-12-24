@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**TeamSprintProjects/TeamSprintProjects** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Team Sprint — Built for real life](./banner.svg)
 
-Here are some ideas to get you started:
+### Welcome to Team Sprint
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+We build practical digital products for everyday challenges, with a focus on usability, clarity, and real-world value.
+
+[Explore Sprint Katha ↗](https://sprintkatha.pages.dev/) · [Browse our repositories ↗](https://github.com/TeamSprintProjects?tab=repositories)
+
+</div>
+
+---
+
+## Featured product
+
+### Sprint Katha
+
+**Simple accounts for everyone.**
+
+A straightforward way for shopkeepers and small businesses to manage customers, cash, stock, and bills in one place.
+
+| Customer accounts | Business essentials | Accessible experience |
+| :--- | :--- | :--- |
+| Keep track of customer balances and payments. | Organize cash, stock, and bills. | Available in English, Urdu, and Pashto. |
+
+**[Visit Sprint Katha →](https://sprintkatha.pages.dev/)**
+
+## What we value
+
+- **Simplicity:** Make everyday tasks easier, not more complicated.
+- **Practicality:** Build around real business needs.
+- **Clarity:** Keep the experience intuitive and approachable.
+- **Progress:** Improve through feedback and continuous learning.
+
+## Projects
+
+This GitHub is the home for Team Sprint's project portfolio. Explore our repositories as new work is published.
+
+<div align="center">
+
+**TEAM SPRINT** · Simple by design. Useful in the real world.
+
+</div>

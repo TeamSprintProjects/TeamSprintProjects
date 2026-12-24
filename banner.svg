@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Team Sprint — Built for real life">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".62" stop-color="#101E42"/><stop offset="1" stop-color="#26205F"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0EA5F5"/><stop offset=".55" stop-color="#285AF5"/><stop offset="1" stop-color="#9333EA"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A9B5FC" stroke-opacity=".09"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#7958FF" stop-opacity=".45"/><stop offset="1" stop-color="#7958FF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+  <ellipse cx="1100" cy="170" rx="340" ry="260" fill="url(#glow)"/>
+  <path d="M1040 0L860 360M1135 0L955 360M1230 0L1050 360" stroke="#ACB8FE" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M1140 46L990 344H904l150-298z" fill="url(#brand)" opacity=".86"/>
+  <path d="M1252 46L1102 344h-35l150-298z" fill="#A98AFF" opacity=".50"/>
+  <rect x="58" y="53" width="7" height="28" rx="3.5" fill="#32B8FF"/>
+  <text x="80" y="75" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" letter-spacing="3.2" fill="#AFD6FF">TEAM SPRINT · GITHUB</text>
+  <text x="57" y="170" font-family="Arial, Helvetica, sans-serif" font-size="75" font-weight="bold" letter-spacing="-1.5" fill="#FFFFFF">Built for real life.</text>
+  <text x="61" y="219" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#D7E5FF">Practical digital products. Clear, useful experiences.</text>
+  <path d="M61 277H758" stroke="#8395DD" stroke-opacity=".35"/>
+  <text x="61" y="314" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" letter-spacing="3" fill="#92B5FF">SIMPLICITY FIRST  /  REAL-WORLD FOCUS</text>
+  <rect x=".8" y=".8" width="1278.4" height="358.4" rx="27.2" fill="none" stroke="#8395DD" stroke-opacity=".37" stroke-width="1.6"/>
+</svg>
